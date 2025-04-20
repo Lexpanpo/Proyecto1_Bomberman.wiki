@@ -1,10 +1,10 @@
 # Page Content
 
-* [Mood Analysis](https://github.com/veawenn/Proyecto-I/wiki/Art#mood-analysis)
-  - [Cover](https://github.com/veawenn/Proyecto-I/wiki/Art#cover)
-  - [Game Manual](https://github.com/veawenn/Proyecto-I/wiki/Art#game-manual)
-* [Sprites](https://github.com/veawenn/Proyecto-I/wiki/Art#sprites)
-* [Level Art](https://github.com/veawenn/Proyecto-I/wiki/Art#level-art)
+* [Mood Analysis](https://github.com/Lexpanpo/Proyecto1_Bomberman/wiki/Art#mood-analysis)
+  - [Cover](https://github.com/Lexpanpo/Proyecto1_Bomberman/wiki/Art#cover)
+  - [Game Manual](https://github.com/Lexpanpo/Proyecto1_Bomberman/wiki/Art#game-manual)
+* [Sprites](https://github.com/Lexpanpo/Proyecto1_Bomberman/wiki/Art#sprites)
+* [Level Art](https://github.com/Lexpanpo/Proyecto1_Bomberman/wiki/Art#level-art)
 
 # Mood Analysis
 
