@@ -24,8 +24,8 @@ Pol Cuenca
 
 ## Index
 
-1. [General Analysis](https://github.com/veawenn/Proyecto-I/wiki/General-Analysis)
-2. [Design](https://github.com/veawenn/Proyecto-I/wiki/Design)
-3. [UI](https://github.com/veawenn/Proyecto-I/wiki/UI)
-4. [Audio](https://github.com/veawenn/Proyecto-I/wiki/Audio)
-5. [Art](https://github.com/veawenn/Proyecto-I/wiki/Art)
+1. [General Analysis](https://github.com/Lexpanpo/Proyecto1_Bomberman/wiki/General-Analysis)
+2. [Design](https://github.com/Lexpanpo/Proyecto1_Bomberman/wiki/Design)
+3. [UI](https://github.com/Lexpanpo/Proyecto1_Bomberman/wiki/UI)
+4. [Audio](https://github.com/Lexpanpo/Proyecto1_Bomberman/wiki/Audio)
+5. [Art](https://github.com/Lexpanpo/Proyecto1_Bomberman/wiki/Art)
