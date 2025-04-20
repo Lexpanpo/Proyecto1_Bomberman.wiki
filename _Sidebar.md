@@ -1,0 +1,6 @@
+* [Home](https://github.com/veawenn/Proyecto-I/wiki)
+* [General Analysis](https://github.com/veawenn/Proyecto-I/wiki/General-Analysis)
+* [Design](https://github.com/veawenn/Proyecto-I/wiki/Design)
+* [UI](https://github.com/veawenn/Proyecto-I/wiki/UI)
+* [Audio](https://github.com/veawenn/Proyecto-I/wiki/Audio)
+* [Art](https://github.com/veawenn/Proyecto-I/wiki/Art)
